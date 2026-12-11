@@ -85,3 +85,7 @@ excalibur-rgb --zone 0 --mode 0 --brightness 0 --rgb 0 0 0
 - `excalibur_wmi.c`: Kernel WMI driver binding to `644C5791-B7B0-4123-A90B-E93876E0DAAD` via `wmidev_block_set()`, exposing `/sys/bus/wmi/devices/644C5791-B7B0-4123-A90B-E93876E0DAAD*/kbd_rgb`.
 - `excalibur_rgb.py`: Native Python Tkinter/Canvas GUI, `pystray` system tray integration, and CLI.
 - `dkms.conf` & `install.sh`: Automated DKMS registration, `udev` permissions, and desktop integration.
+
+## License
+
+GPL-2.0-or-later — see `LICENSE`.
